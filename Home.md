@@ -1,4 +1,4 @@
-Below is the Markdown template for Reddit posts:
+Below is the Markdown template for posts in the [Reddit submissions megathread](https://www.reddit.com/r/adventofcode/):
 
     Python via Jupyter Notebook ([Fiddle with it in Binder](https://mybinder.org/v2/gh/markusschanta/advent-of-code-2022/HEAD))
 
